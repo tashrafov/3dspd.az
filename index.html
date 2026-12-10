@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3DSPD — 3D skan, dizayn və çap, Bakı</title>
+<meta name="description" content="3D skan, 3D dizayn, FDM və SLA 3D çap, 3D printerlərin təmiri və silikon qəliblər. Sınan və satışda olmayan avtomobil hissələrini yenidən hazırlayırıq. Bakı.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://3dspd.az/">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://3dspd.az/">
+<meta property="og:title" content="3DSPD — 3D Scan Print Design">
+<meta property="og:description" content="İdeyanızı reallığa çeviririk: 3D skan, dizayn və çap, Bakı.">
+<meta property="og:image" content="https://3dspd.az/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/unbounded-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Məzmuna keç</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top"><img src="brand/logo-400.png" srcset="brand/logo-400.png 1x, brand/logo-800.png 2x" alt="3DSPD — 3D Scan Print Design" width="104" height="62"></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#services" data-i18n="nav.services">Xidmətlər</a>
+      <a href="#works" data-i18n="nav.works">İşlərimiz</a>
+      <a href="#contact" data-i18n="nav.contact">Əlaqə</a>
+    </nav>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="az" aria-pressed="true">AZ</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+    </div>
+    <a class="btn btn-dark top-cta js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.wa">WhatsApp-a yaz</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <h1 data-i18n="hero.title">İdeyanızı reallığa çeviririk</h1>
+        <p class="lead" data-i18n="hero.lead">3D skan, 3D dizayn və 3D çap, Bakıda. Satışda tapılmayan avtomobil hissələri, ehtiyat detallar və fərdi sifarişlər.</p>
+        <div class="actions">
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.wa">WhatsApp-a yaz</span></a>
+          <a class="btn btn-line js-tel" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span data-i18n="cta.call">Zəng et</span></a>
+        </div>
+        <p class="hint" data-i18n="hero.hint">Detalın şəklini göndərin, qiyməti və hazırlanma müddəti haqqında məlumat verək.</p>
+      </div>
+      <figure class="hero-art">
+        <canvas id="printer" role="img" aria-label="Hissə əvvəlcə skan edilir, sonra qat-qat çap olunur" data-i18n-attr="aria-label:hero.art"></canvas>
+        <button type="button" class="anim-toggle" id="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+        </button>
+        <figcaption class="stages" aria-hidden="true">
+          <span class="st st-scan" data-i18n="stage.scan">Skan</span>
+          <span class="st st-design" data-i18n="stage.design">Model</span>
+          <span class="st st-print" data-i18n="stage.print">Çap</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-h">
+    <div class="wrap svc-intro">
+      <h2 id="services-h" data-i18n="services.title">Xidmətlərimiz</h2>
+      <p class="section-lead" data-i18n="services.lead">Hər xidməti ayrıca və ya birlikdə sifariş edə bilərsiniz: yalnız skan, yalnız dizayn, hazır faylınızın çapı və ya hamısı birdən.</p>
+    </div>
+    <article class="svc" id="svc-scan" aria-labelledby="p1-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p1-h" data-i18n="p1.t">3D skan</h3>
+          <p class="svc-lead" data-i18n="p1.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p1.b1"></li>
+            <li data-i18n="p1.b2"></li>
+            <li data-i18n="p1.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="scan" role="img" aria-label="3D skan" data-i18n-attr="aria-label:p1.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="svc" id="svc-design" aria-labelledby="p2-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p2-h" data-i18n="p2.t">3D dizayn</h3>
+          <p class="svc-lead" data-i18n="p2.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p2.b1"></li>
+            <li data-i18n="p2.b2"></li>
+            <li data-i18n="p2.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="design" role="img" aria-label="3D dizayn" data-i18n-attr="aria-label:p2.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="svc" id="svc-fdm" aria-labelledby="p3-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p3-h" data-i18n="p3.t">FDM 3D çap</h3>
+          <p class="svc-lead" data-i18n="p3.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p3.b1"></li>
+            <li data-i18n="p3.b2"></li>
+            <li data-i18n="p3.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="fdm" role="img" aria-label="FDM 3D çap" data-i18n-attr="aria-label:p3.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="svc" id="svc-sla" aria-labelledby="p4-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p4-h" data-i18n="p4.t">SLA 3D çap</h3>
+          <p class="svc-lead" data-i18n="p4.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p4.b1"></li>
+            <li data-i18n="p4.b2"></li>
+            <li data-i18n="p4.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="sla" role="img" aria-label="SLA 3D çap" data-i18n-attr="aria-label:p4.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="svc" id="svc-repair" aria-labelledby="p5-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p5-h" data-i18n="p5.t">3D printerlərin təmiri və servisi</h3>
+          <p class="svc-lead" data-i18n="p5.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p5.b1"></li>
+            <li data-i18n="p5.b2"></li>
+            <li data-i18n="p5.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="repair" role="img" aria-label="3D printerlərin təmiri və servisi" data-i18n-attr="aria-label:p5.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="svc" id="svc-mould" aria-labelledby="p6-h">
+      <div class="wrap svc-in">
+        <div class="svc-text">
+          <h3 id="p6-h" data-i18n="p6.t">Silikon qəliblərin dizaynı və hazırlanması</h3>
+          <p class="svc-lead" data-i18n="p6.l"></p>
+          <ul class="svc-points">
+            <li data-i18n="p6.b1"></li>
+            <li data-i18n="p6.b2"></li>
+            <li data-i18n="p6.b3"></li>
+          </ul>
+          <a class="btn btn-dark js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="svc.ask">Bu xidmət haqqında soruş</span></a>
+        </div>
+        <div class="svc-art">
+          <canvas data-anim="mould" role="img" aria-label="Silikon qəliblərin dizaynı və hazırlanması" data-i18n-attr="aria-label:p6.t"></canvas>
+          <button type="button" class="anim-toggle" aria-pressed="false" aria-label="Animasiyanı dayandır" data-i18n-attr="aria-label:hero.pause">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="works-head">
+        <h2 id="works-h" data-i18n="works.title">İşlərimiz</h2>
+        <div class="filters" role="group" aria-label="Filter">
+          <button type="button" data-f="all" aria-pressed="true" data-i18n="f.all">Hamısı</button>
+          <button type="button" data-f="car" aria-pressed="false" data-i18n="f.car">Avto hissələr</button>
+          <button type="button" data-f="scan" aria-pressed="false" data-i18n="f.scan">Skan</button>
+          <button type="button" data-f="design" aria-pressed="false" data-i18n="f.design">Dizayn</button>
+          <button type="button" data-f="print" aria-pressed="false" data-i18n="f.print">Çap</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <button type="button" class="btn-more" id="works-more" hidden>Daha çox</button>
+      <p class="more"><span data-i18n="works.more">Daha çox iş Instagram və TikTok səhifələrimizdədir.</span>
+        <a class="js-ig" href="#contact">Instagram</a>
+        <a class="js-tt" href="#contact">TikTok</a></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap contact-in">
+      <div class="contact-info">
+        <h2 id="contact-h" data-i18n="contact.title">Əlaqə</h2>
+        <a class="phone js-tel js-phone-text" href="#contact">+994 10 201 42 42</a>
+        <div class="actions">
+          <a class="btn btn-lime js-wa" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+          <a class="btn btn-ghost js-ig" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg>Instagram</a>
+          <a class="btn btn-ghost js-tt" href="#contact"><svg class="ic" aria-hidden="true"><use href="#i-tt"/></svg>TikTok</a>
+        </div>
+        <dl class="facts">
+          <div><dt data-i18n="contact.address">Ünvan</dt><dd class="js-address"></dd></div>
+          <div><dt data-i18n="contact.hours">İş saatları</dt><dd class="js-hours"></dd></div>
+        </dl>
+        <a class="maplink js-maplink" href="#contact" target="_blank" rel="noopener" data-i18n="contact.route">Xəritədə yol göstər</a>
+      </div>
+      <div class="map"><iframe class="js-map" title="Xəritə" data-i18n-attr="title:contact.map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img class="foot-logo" src="brand/logo-400.png" srcset="brand/logo-400.png 1x, brand/logo-800.png 2x" alt="3DSPD — 3D Scan Print Design" width="134" height="80">
+    <span>© <span id="year">2026</span> 3DSPD. <span data-i18n="foot.text">3D skan, 3D dizayn və 3D çap, Bakı</span></span>
+  </div>
+</footer>
+
+<a class="fab js-wa" href="#contact" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<dialog class="lightbox" id="lightbox" aria-label="Media">
+  <button type="button" class="lb-close" id="lb-close" aria-label="Bağla" data-i18n-attr="aria-label:close">×</button>
+  <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Əvvəlki" data-i18n-attr="aria-label:lb.prev">‹</button>
+  <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Növbəti" data-i18n-attr="aria-label:lb.next">›</button>
+  <div class="lb-body" id="lb-body"></div>
+  <p class="lb-cap" id="lb-cap"></p>
+</dialog>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.7-.6z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 7.1 7.1l1.4-2.3L21 15.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.3v13.1a2.9 2.9 0 1 1-2.1-2.8V8.9a6.2 6.2 0 1 0 5.4 6.2V8.4a7.6 7.6 0 0 0 4.4 1.4V6.5a4.4 4.4 0 0 1-4.4-4.5z"/></symbol>
+</svg>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/printer.js"></script>
+<script src="js/services.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
