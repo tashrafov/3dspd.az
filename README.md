@@ -36,32 +36,6 @@ The gallery already has 3 videos and 18 photos. To add more:
 
 The grid shows 8 works, then a "Show more" button.
 
-## Publish on GitHub Pages
-1. Create a repository (e.g. `3dspd-site`) and upload **everything in this folder**, including
-   `CNAME` and `.nojekyll`.
-2. In the repository, open **Settings → Pages**:
-   - **Source:** *Deploy from a branch*
-   - **Branch:** `main`, folder `/ (root)` → **Save**
-
-   After a minute the site is live at `https://<your-username>.github.io/3dspd-site/`.
-3. **Custom domain:** the `CNAME` file already contains `3dspd.az`. Settings → Pages → Custom
-   domain should show `3dspd.az`; if not, type it there and click **Save**.
-
-## Point 3dspd.az to GitHub (at your .az domain registrar)
-In the domain's DNS settings, add:
-
-| Type  | Name / Host | Value                       |
-|-------|-------------|-----------------------------|
-| A     | @           | 185.199.108.153             |
-| A     | @           | 185.199.109.153             |
-| A     | @           | 185.199.110.153             |
-| A     | @           | 185.199.111.153             |
-| CNAME | www         | `<your-username>.github.io` |
-
-Remove any other A record for `@` (often a registrar "parking" page). DNS changes take from a few
-minutes to a few hours. When GitHub shows the domain as verified, tick **Enforce HTTPS** in
-Settings → Pages.
-
 ## Updating later
 Edit or upload files in the GitHub repository (the web editor is fine). The site updates
 automatically within a minute or two.
